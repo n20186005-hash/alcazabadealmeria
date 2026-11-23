@@ -1,7 +1,8 @@
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 
 export default function MapEmbed() {
   const t = useTranslations('mapSection');
+  const locale = useLocale();
 
   return (
     <section id="map" className="section-padding" style={{ background: 'var(--bg-secondary)' }}>
@@ -25,14 +26,14 @@ export default function MapEmbed() {
             This is for visual cleanliness only. Google's Terms of Service apply.
           */}
           <iframe
-            src="https://maps.google.com/maps?q=Conjunto+Monumental+de+la+Alcazaba+de+Almería&output=embed"
+            src={`https://maps.google.com/maps?q=Conjunto+Monumental+de+la+Alcazaba+de+Almer%C3%ADa&output=embed&hl=${locale === 'zh' ? 'zh-CN' : locale}`}
             width="100%"
             height="450"
             style={{ border: 0 }}
             allowFullScreen
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
-            title="Google Maps - Alcazaba of Almería"
+            title={t('title')}
           />
         </div>
 

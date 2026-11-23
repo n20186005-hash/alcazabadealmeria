@@ -4,6 +4,7 @@
     "description": "规划您的阿尔卡萨瓦城堡之旅——西班牙最大的摩尔人堡垒之一。查看门票与费用、开放时间、交通方式、导游服务与实用建议。"
   },
   "header": {
+    "theme": "切换配色主题",
     "home": "首页",
     "gallery": "图库",
     "reviews": "评价",
@@ -78,9 +79,9 @@
     "googleRating": "谷歌评分",
     "googleRatingValue": "4.6 (16,223)",
     "address": "地址",
-    "addressValue": "RGRH+6W, C. Almanzor, s/n, 04002 Almería, Spain",
-    "plusCode": "Plus Code",
-    "plusCodeValue": "RGRH+6W Almería, Spain",
+    "addressValue": "RGRH+6W, C. Almanzor, s/n, 04002 Almería，西班牙",
+    "plusCode": "地图位置代码",
+    "plusCodeValue": "RGRH+6W Almería，西班牙",
     "phone": "联系电话",
     "phoneValue": "+34 950 80 10 08"
   },
@@ -180,6 +181,10 @@
     ]
   },
   "gallery": {
+    "photoNumber": "阿尔梅里亚城堡照片 {number}",
+    "previous": "上一张照片",
+    "next": "下一张照片",
+    "close": "关闭照片查看器",
     "title": "照片画廊",
     "subtitle": "阿尔卡萨瓦城堡的壮丽景象",
     "captions": [
@@ -252,7 +257,7 @@
   },
   "mapSection": {
     "title": "地图位置",
-    "subtitle": "C. Almanzor, s/n, 04002 Almería, Spain",
+    "subtitle": "C. Almanzor, s/n, 04002 Almería，西班牙",
     "openMaps": "在Google地图上查看位置"
   },
   "footer": {

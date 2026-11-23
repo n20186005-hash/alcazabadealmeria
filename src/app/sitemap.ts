@@ -1,8 +1,10 @@
 import type { MetadataRoute } from 'next';
 
+import { places } from '@/data/explore';
+
 const BASE = 'https://www.alcazabadealmeria.com';
 const locales = ['en', 'es', 'zh'] as const;
-const paths = ['', '/privacy-policy', '/terms-of-service', '/cookie-settings'] as const;
+const paths = ['', '/privacy-policy', '/terms-of-service', '/cookie-settings', ...places.map(({ slug }) => `/explore/${slug}`)];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [];

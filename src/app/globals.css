@@ -190,3 +190,76 @@ h1, h2, h3, h4, h5, h6 {
 a {
   transition: color 0.2s ease;
 }
+
+.attraction-hero {
+  min-height: min(76svh, 52rem);
+}
+
+.attraction-hero-shade {
+  background:
+    linear-gradient(0deg, rgb(9 20 14 / 85%), transparent 85%),
+    var(--hero-overlay);
+}
+
+.attraction-hero-link {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 9999px;
+  background: rgb(255 255 255 / 15%);
+  padding: 0.625rem 1rem;
+  color: white;
+  backdrop-filter: blur(8px);
+}
+
+.attraction-hero-link:hover,
+.attraction-hero-link:focus-visible {
+  background: rgb(255 255 255 / 28%);
+}
+
+.attraction-sections {
+  display: grid;
+  gap: clamp(2.25rem, 5vw, 4rem);
+}
+
+.attraction-guide h2::after {
+  content: '';
+  display: block;
+  width: 3rem;
+  height: 2px;
+  margin-top: 0.75rem;
+  background: var(--accent);
+}
+
+.attraction-guide .attraction-panel {
+  border: 1px solid var(--border-color);
+  border-radius: 0.75rem;
+  background: var(--card-bg);
+  box-shadow: var(--card-shadow);
+}
+
+.attraction-guide .attraction-tint,
+.attraction-guide .attraction-about {
+  background: var(--bg-tertiary);
+}
+
+.attraction-guide .attraction-about {
+  border-color: var(--accent);
+}
+
+.attraction-guide section p {
+  overflow-wrap: anywhere;
+}
+
+.attraction-guide .attraction-map-button {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 9999px;
+  padding: 0.625rem 1.125rem;
+  background: var(--color-water-700);
+  color: white;
+}
+
+.attraction-guide .attraction-map-button:hover,
+.attraction-guide .attraction-map-button:focus-visible {
+  background: var(--color-water-800);
+}

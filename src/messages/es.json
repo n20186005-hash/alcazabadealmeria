@@ -4,6 +4,7 @@
     "description": "Planifica tu visita al Conjunto Monumental de la Alcazaba de Almería, una de las mayores fortalezas moriscas de España. Entradas y precios, horarios, cómo llegar, visitas guiadas y consejos para 2026."
   },
   "header": {
+    "theme": "Cambiar tema de color",
     "home": "Inicio",
     "gallery": "Galería",
     "reviews": "Opiniones",
@@ -78,9 +79,9 @@
     "googleRating": "Valoración de Google",
     "googleRatingValue": "4.6 (16,223)",
     "address": "Dirección",
-    "addressValue": "RGRH+6W, C. Almanzor, s/n, 04002 Almería, Spain",
-    "plusCode": "Plus Code",
-    "plusCodeValue": "RGRH+6W Almería, Spain",
+    "addressValue": "RGRH+6W, C. Almanzor, s/n, 04002 Almería, España",
+    "plusCode": "Código Plus",
+    "plusCodeValue": "RGRH+6W Almería, España",
     "phone": "Teléfono",
     "phoneValue": "+34 950 80 10 08"
   },
@@ -180,6 +181,10 @@
     ]
   },
   "gallery": {
+    "photoNumber": "Foto {number} de la Alcazaba de Almería",
+    "previous": "Foto anterior",
+    "next": "Foto siguiente",
+    "close": "Cerrar visor de fotos",
     "title": "Galería de Fotos",
     "subtitle": "Vistas Espectaculares de la Alcazaba",
     "captions": [
@@ -252,7 +257,7 @@
   },
   "mapSection": {
     "title": "Ubicación en el Mapa",
-    "subtitle": "C. Almanzor, s/n, 04002 Almería, Spain",
+    "subtitle": "C. Almanzor, s/n, 04002 Almería, España",
     "openMaps": "Ver en Google Maps"
   },
   "footer": {

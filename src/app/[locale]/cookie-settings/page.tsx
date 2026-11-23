@@ -1,5 +1,6 @@
 import { setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
+import { legalMetadata } from '@/i18n/legal-metadata';
 import CookieSettingsClient from './CookieSettingsClient';
 
 export async function generateMetadata({
@@ -7,20 +8,8 @@ export async function generateMetadata({
 }: {
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
-  const baseUrl = 'https://willowcreekhoodoos.com';
-  const zhUrl = `${baseUrl}/cookie-settings`;
-  const enUrl = `${baseUrl}/en/cookie-settings`;
-
-  return {
-    alternates: {
-      canonical: zhUrl,
-      languages: {
-        'zh': zhUrl,
-        'en': enUrl,
-        'x-default': zhUrl,
-      },
-    },
-  };
+  const { locale } = await params;
+  return legalMetadata(locale, 'cookie-settings', 'cookieSettings');
 }
 
 export default async function CookiePage({

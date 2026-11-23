@@ -1,5 +1,6 @@
 'use client';
 
+import LanguageToggle from '@/components/LanguageToggle';
 import { useTranslations, useLocale } from 'next-intl';
 import { useState, useEffect } from 'react';
 
@@ -42,7 +43,9 @@ function CookieToggle({
       <button
         onClick={locked ? undefined : onToggle}
         className={`cookie-toggle flex-shrink-0 ${enabled ? 'active' : ''} ${locked ? 'opacity-60 cursor-not-allowed' : ''}`}
-        aria-label={`Toggle ${label}`}
+        role="switch"
+        aria-checked={enabled}
+        aria-label={label}
         disabled={locked}
       />
     </div>
@@ -76,17 +79,20 @@ export default function CookieSettingsClient() {
   return (
     <div className="min-h-screen" style={{ background: 'var(--bg-primary)' }}>
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
-        <a
-          href={homeHref}
-          className="inline-flex items-center gap-2 text-sm font-medium mb-10 transition-colors"
-          style={{ color: 'var(--accent)' }}
-        >
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-            <line x1="19" y1="12" x2="5" y2="12" />
-            <polyline points="12 19 5 12 12 5" />
-          </svg>
-          {ht('backToHome')}
-        </a>
+        <div className="mb-10 flex items-center justify-between gap-4">
+          <a
+            href={homeHref}
+            className="inline-flex items-center gap-2 text-sm font-medium transition-colors"
+            style={{ color: 'var(--accent)' }}
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+              <line x1="19" y1="12" x2="5" y2="12" />
+              <polyline points="12 19 5 12 12 5" />
+            </svg>
+            {ht('backToHome')}
+          </a>
+          <LanguageToggle />
+        </div>
 
         <h1 className="font-display text-3xl sm:text-4xl font-bold mb-3" style={{ color: 'var(--text-primary)' }}>
           {t('title')}

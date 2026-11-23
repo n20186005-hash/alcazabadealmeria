@@ -1,6 +1,8 @@
 'use client';
 
 import { useTranslations, useLocale } from 'next-intl';
+import { exploreTitle } from '@/data/explore-labels';
+import type { Locale } from '@/i18n/routing';
 import LanguageToggle from './LanguageToggle';
 import ThemeToggle from './ThemeToggle';
 import { useState, useEffect } from 'react';
@@ -36,13 +38,14 @@ export default function Header() {
           {(['gallery', 'reviews', 'map'] as const).map((section) => (
             <a
               key={section}
-              href={`/#${section}`}
+              href={`/${locale}#${section}`}
               className="text-sm font-medium transition-colors"
               style={{ color: scrolled ? 'var(--text-secondary)' : 'rgba(255,255,255,0.85)' }}
             >
               {t(section)}
             </a>
           ))}
+          <a href={`/${locale}#nearby`} className="text-sm font-medium" style={{ color: scrolled ? 'var(--text-secondary)' : '#fff' }}>{exploreTitle[locale as Locale]}</a>
         </nav>
 
         <div className="flex items-center gap-2">

@@ -3,27 +3,9 @@
 import { useTranslations, useMessages } from 'next-intl';
 import { useState, useCallback } from 'react';
 
-const photos = [
-  { src: '/gallery/conjunto-monumental-de-la-alcazaba-de-almeria (1).jpg', alt: 'Alcazaba of Almería Photo 1' },
-  { src: '/gallery/conjunto-monumental-de-la-alcazaba-de-almeria (2).jpg', alt: 'Alcazaba of Almería Photo 2' },
-  { src: '/gallery/conjunto-monumental-de-la-alcazaba-de-almeria (3).jpg', alt: 'Alcazaba of Almería Photo 3' },
-  { src: '/gallery/conjunto-monumental-de-la-alcazaba-de-almeria (4).jpg', alt: 'Alcazaba of Almería Photo 4' },
-  { src: '/gallery/conjunto-monumental-de-la-alcazaba-de-almeria (5).jpg', alt: 'Alcazaba of Almería Photo 5' },
-  { src: '/gallery/conjunto-monumental-de-la-alcazaba-de-almeria (6).jpg', alt: 'Alcazaba of Almería Photo 6' },
-  { src: '/gallery/conjunto-monumental-de-la-alcazaba-de-almeria (7).jpg', alt: 'Alcazaba of Almería Photo 7' },
-  { src: '/gallery/conjunto-monumental-de-la-alcazaba-de-almeria (8).jpg', alt: 'Alcazaba of Almería Photo 8' },
-  { src: '/gallery/conjunto-monumental-de-la-alcazaba-de-almeria (9).jpg', alt: 'Alcazaba of Almería Photo 9' },
-  { src: '/gallery/conjunto-monumental-de-la-alcazaba-de-almeria (10).jpg', alt: 'Alcazaba of Almería Photo 10' },
-  { src: '/gallery/conjunto-monumental-de-la-alcazaba-de-almeria (11).jpg', alt: 'Alcazaba of Almería Photo 11' },
-  { src: '/gallery/conjunto-monumental-de-la-alcazaba-de-almeria (12).jpg', alt: 'Alcazaba of Almería Photo 12' },
-  { src: '/gallery/conjunto-monumental-de-la-alcazaba-de-almeria (13).jpg', alt: 'Alcazaba of Almería Photo 13' },
-  { src: '/gallery/conjunto-monumental-de-la-alcazaba-de-almeria (14).jpg', alt: 'Alcazaba of Almería Photo 14' },
-  { src: '/gallery/conjunto-monumental-de-la-alcazaba-de-almeria (15).jpg', alt: 'Alcazaba of Almería Photo 15' },
-  { src: '/gallery/conjunto-monumental-de-la-alcazaba-de-almeria (16).jpg', alt: 'Alcazaba of Almería Photo 16' },
-  { src: '/gallery/conjunto-monumental-de-la-alcazaba-de-almeria (17).jpg', alt: 'Alcazaba of Almería Photo 17' },
-  { src: '/gallery/conjunto-monumental-de-la-alcazaba-de-almeria (18).jpg', alt: 'Alcazaba of Almería Photo 18' },
-  { src: '/gallery/conjunto-monumental-de-la-alcazaba-de-almeria (19).jpg', alt: 'Alcazaba of Almería Photo 19' },
-];
+const photos = Array.from({ length: 19 }, (_, index) => ({
+  src: `/gallery/conjunto-monumental-de-la-alcazaba-de-almeria (${index + 1}).jpg`,
+}));
 
 export default function Gallery() {
   const t = useTranslations('gallery');
@@ -35,7 +17,7 @@ export default function Gallery() {
 
   const galleryPhotos = photos.map((photo, i) => ({
     ...photo,
-    alt: captions[i] || photo.alt,
+    alt: captions[i] || t('photoNumber', { number: i + 1 }),
   }));
 
   const goToPrevious = useCallback(() => {
@@ -94,7 +76,7 @@ export default function Gallery() {
                 <button
                   onClick={goToPrevious}
                   className="absolute left-2 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white rounded-full shadow-lg flex items-center justify-center transition-colors"
-                  aria-label="Previous photo"
+                  aria-label={t('previous')}
                 >
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <polyline points="15 18 9 12 15 6" />
@@ -103,7 +85,7 @@ export default function Gallery() {
                 <button
                   onClick={goToNext}
                   className="absolute right-2 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white rounded-full shadow-lg flex items-center justify-center transition-colors"
-                  aria-label="Next photo"
+                  aria-label={t('next')}
                 >
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <polyline points="9 18 15 12 9 6" />
@@ -153,7 +135,7 @@ export default function Gallery() {
           <button
             onClick={closeLightbox}
             className="absolute top-4 right-4 w-10 h-10 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors"
-            aria-label="Close lightbox"
+            aria-label={t('close')}
           >
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2">
               <line x1="18" y1="6" x2="6" y2="18" />
@@ -164,7 +146,7 @@ export default function Gallery() {
           <button
             onClick={(e) => { e.stopPropagation(); goToPrevious(); }}
             className="absolute left-4 w-12 h-12 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors"
-            aria-label="Previous photo"
+            aria-label={t('previous')}
           >
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2">
               <polyline points="15 18 9 12 15 6" />
@@ -181,7 +163,7 @@ export default function Gallery() {
           <button
             onClick={(e) => { e.stopPropagation(); goToNext(); }}
             className="absolute right-4 w-12 h-12 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors"
-            aria-label="Next photo"
+            aria-label={t('next')}
           >
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2">
               <polyline points="9 18 15 12 9 6" />

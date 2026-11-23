@@ -4,6 +4,7 @@
     "description": "Plan your visit to the Alcazaba of Almería, one of Spain's largest Moorish fortresses. Find tickets & entry fees, opening hours, how to get there, guided tours, and 2026 visitor tips."
   },
   "header": {
+    "theme": "Switch color theme",
     "home": "Home",
     "gallery": "Gallery",
     "reviews": "Reviews",
@@ -180,6 +181,10 @@
     ]
   },
   "gallery": {
+    "photoNumber": "Alcazaba of Almería photo {number}",
+    "previous": "Previous photo",
+    "next": "Next photo",
+    "close": "Close photo viewer",
     "title": "Photo Gallery",
     "subtitle": "Spectacular Views of the Alcazaba",
     "captions": [
