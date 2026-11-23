@@ -41,7 +41,7 @@ export default async function StructuredData({ locale }: { locale: string }) {
         aggregateRating: {
           '@type': 'AggregateRating',
           ratingValue: '4.6',
-          reviewCount: '16223',
+          reviewCount: '16443',
         },
         sameAs: [
           'https://www.alcazabadealmeria.com/',
