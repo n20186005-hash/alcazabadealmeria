@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Alcazaba de Almería: Tickets, Hours & Visitor Guide",
-    "description": "Plan your visit to the Alcazaba of Almería, one of Spain's largest Moorish fortresses. Find tickets & entry fees, opening hours, how to get there, guided tours, and 2026 visitor tips."
+    "title": "Alcazaba de Almería | Entrance, hours and walking route",
+    "description": "Find the Calle Almanzor entrance, check seasonal hours and fees, and follow the three enclosures of the Alcazaba de Almería. See how to arrange wheelchair access."
   },
   "header": {
     "theme": "Switch color theme",
@@ -22,12 +22,12 @@
   },
   "intro": {
     "title": "Discover the Alcazaba",
-    "description": "The Conjunto Monumental de la Alcazaba de Almería is one of the largest surviving Moorish fortresses in Spain. Located in Almería, Andalusia, this magnificent monumental complex boasts a rich history and overlooks the city and the Mediterranean Sea, offering an immersive historical and cultural experience.",
+    "description": "The Alcazaba de Almería rises above the old town in three stages. From Calle Almanzor, the path climbs through gardens to the remains of a palace city. Higher up, the courtyard of a Christian castle gives the last enclosure a very different feel.",
     "visitGuide": {
       "title": "Visit Tips",
       "items": [
         "Wear comfortable walking shoes as the fortress has many cobblestone paths and stairs.",
-        "During summer, protect yourself from the sun and visit early morning or late afternoon to avoid the heat.",
+        "For a manual wheelchair, contact the monument before travelling. The adapted entrance is on Calle Ramón Castilla Pérez, uphill from the usual starting point.",
         "The fortress provides excellent panoramic views of the city of Almería and its port."
       ]
     },
@@ -79,56 +79,58 @@
     "googleRating": "Google Rating",
     "googleRatingValue": "4.6 (16,443)",
     "address": "Address",
-    "addressValue": "RGRH+6W, C. Almanzor, s/n, 04002 Almería, Spain",
-    "plusCode": "Plus Code",
-    "plusCodeValue": "RGRH+6W Almería, Spain",
+    "addressValue": "Calle Almanzor, s/n, 04002 Almería, Spain",
+    "plusCode": "Manual wheelchair entrance by arrangement",
+    "plusCodeValue": "Calle Ramón Castilla Pérez",
     "phone": "Phone",
     "phoneValue": "+34 950 80 10 08"
   },
   "hours": {
     "title": "Visiting Hours",
     "park": "Site Access",
-    "parkTime": "Open Tuesday to Sunday (hours vary by season, closed on Mondays)",
-    "bestTime": "Best Time to Visit",
-    "bestTimeSpring": "Spring: Pleasant weather, gardens in bloom",
-    "bestTimeSummer": "Summer: Cooler in the mornings and evenings, avoid midday heat",
-    "bestTimeAutumn": "Autumn: Mild weather, perfect for leisurely walks",
-    "bestTimeWinter": "Winter: Fewer tourists, quiet appreciation of the monuments",
-    "tip": "Please note that specific opening hours may vary depending on the season and holidays. It is recommended to plan your visit accordingly."
+    "parkTime": "Sundays and designated opening holidays 09:00–15:00. Mondays usually closed. Check the holiday calendar for exceptions.",
+    "bestTime": "Tuesday to Saturday",
+    "bestTimeSpring": "21 March–20 June · 09:00–21:00",
+    "bestTimeSummer": "21 June–20 September · 09:00–14:00 and 19:00–22:00",
+    "bestTimeAutumn": "21 September–20 March · 09:00–18:00",
+    "bestTimeWinter": "On a holiday, check the special schedule before using these times.",
+    "tip": "Staff start clearing the site 15 minutes before closing. At the gate, check which paths and towers are open before setting out.",
+    "officialHours": "Official hours and fees",
+    "adaptedRoute": "Adapted route"
   },
   "tickets": {
     "title": "Admission Information",
     "park": "Site Visit",
-    "parkPrice": "Free for EU citizens, other visitors typically pay a nominal fee (around 1.5 EUR)",
+    "parkPrice": "Free for EU citizens with proof of citizenship. Other visitors pay €1.50.",
     "parking": "Parking",
     "parkingPrice": "Paid public parking available nearby",
     "guided": "Guided Tours",
-    "guidedPrice": "In-depth paid guided tours available in multiple languages"
+    "guidedPrice": "You can visit independently. Ask the monument about dates and booking for organised visits."
   },
   "transport": {
     "title": "How to Get Here",
     "fromCenter": "From Almería Center",
-    "fromCenterDesc": "The fortress is located above the old town, within walking distance from the city center, though it involves an uphill climb.",
+    "fromCenterDesc": "From Puerta de Purchena, follow Calle de las Tiendas to Plaza de la Administración Vieja. Take Calle Arráez down to Calle de la Reina, then climb to Calle Almanzor.",
     "fromStation": "From Train/Bus Station",
     "fromStationDesc": "About 2 km from Almería Central Station, accessible by municipal bus or taxi.",
     "fromAirport": "From Airport",
     "fromAirportDesc": "About 10 km from Almería Airport, it is recommended to take a taxi or airport bus to the city center and transfer.",
     "publicTransport": "Public Transport",
-    "publicTransportDesc": "Several local bus lines stop near the fortress.",
+    "publicTransportDesc": "The operator lists city bus line 1 (Casco Histórico) for the main gate. Check the current stop before boarding.",
     "walking": "Walking",
-    "walkingDesc": "Walk through the historical Medina alleys for unique scenery.",
+    "walkingDesc": "The zigzag ramp beyond the gate still climbs. Allow for cobbles and steps on the way back as well.",
     "driving": "Driving",
     "drivingDesc": "Streets around the fortress are narrow; it is recommended to park in public lots in the city and walk."
   },
   "route": {
     "title": "Recommended Route",
-    "overview": "Journey through the three enclosures and experience the evolution of history.",
+    "overview": "Use the Muro de la Vela as your halfway landmark. If the climb is tiring, the open space below the wall makes a good place to decide whether to continue.",
     "steps": [
-      "Enter through the main gate and walk through the beautiful gardens of the first enclosure",
-      "Enter the second enclosure to explore the palace ruins and Islamic cisterns",
-      "Climb the Muro de la Vela for a panoramic view of the city",
-      "Enter the third enclosure to see the solid fortress built during the Catholic Monarchs' era",
-      "Enjoy the view of the harbor and the Mediterranean Sea from the north wall viewpoint"
+      "Start at Calle Almanzor, s/n. Look for the Torre de la Guardia and follow the zigzag ramp to the Puerta de la Justicia.",
+      "In the first enclosure, walk through the gardens towards the Muro de la Vela. Stop here for a shorter visit if the slope is already demanding.",
+      "For the second enclosure, look for the passage through the tower at the southern end of the wall. Follow the signed path if it is open.",
+      "Look down at the outlines of rooms in the palace area. Stay on the marked walkway around the excavations.",
+      "If the third enclosure is open, continue to the castle courtyard. Check the return route before heading towards any tower."
     ]
   },
   "photoSpots": {
@@ -143,7 +145,7 @@
       {
         "title": "Muro de la Vela Viewpoint",
         "description": "From here, capture Almería's iconic white walls and the blue Mediterranean Sea.",
-        "location": "Between the Second and Third Enclosures",
+        "location": "Between the first and second enclosures",
         "image": "/gallery/conjunto-monumental-de-la-alcazaba-de-almeria (2).jpg"
       },
       {
@@ -340,24 +342,36 @@
     "title": "Frequently Asked Questions",
     "items": [
       {
-        "question": "Is admission to the Alcazaba de Almería free?",
-        "answer": "Entry is free for citizens of the European Union. Other visitors pay a nominal fee of around 1.5 EUR. Paid public parking is available nearby."
+        "question": "Which address should I use for the main entrance?",
+        "answer": "Use Calle Almanzor, s/n, 04002 Almería. A pin in the middle of the fortress can leave you facing a wall. Follow signs to the Torre de la Guardia."
       },
       {
-        "question": "What are the opening hours of the Alcazaba?",
-        "answer": "The monument is open from Tuesday to Sunday and closed on Mondays. Opening times vary by season, so it is best to check before your visit."
+        "question": "Can I use a wheelchair at the Alcazaba?",
+        "answer": "Access is partial. For a manual wheelchair, call +34 950 80 10 08 between 09:00 and 14:00 before visiting to arrange entry via Calle Ramón Castilla Pérez in the third enclosure. This entrance is unsuitable for powered chairs. Contact staff about alternatives before travelling."
       },
       {
-        "question": "How do I get to the Alcazaba de Almería?",
-        "answer": "The fortress sits above the old town and is within walking distance of the city centre (with an uphill climb). It is about 2 km from the train and bus station and 10 km from Almería Airport, reachable by bus, taxi, or on foot through the historic Medina."
+        "question": "How late can I use the adapted entrance?",
+        "answer": "The cut-off is 90 minutes before staff start clearing the site. For an 18:00 close, clearance starts at 17:45, so arrange to enter by 16:15."
       },
       {
-        "question": "Are guided tours available?",
-        "answer": "Yes. In-depth paid guided tours are available in multiple languages, offering a closer look at the palace ruins, Islamic cisterns, and defensive fortifications."
+        "question": "Where does the adapted route go?",
+        "answer": "It climbs through the moat towards the castle courtyard and the second enclosure, where there is an accessible toilet. Ask about the onward passage through Torre Sur to the Muro de la Vela esplanade."
       },
       {
-        "question": "What is the Alcazaba and why should I visit?",
-        "answer": "The Conjunto Monumental de la Alcazaba de Almería is one of the largest surviving Moorish fortresses in Spain, built in the 10th century by Abd al-Rahman III. Its three enclosures, Islamic gardens, and panoramic views over the city and the Mediterranean make it a highlight of Andalusia."
+        "question": "Can I visit all three enclosures on an opening day?",
+        "answer": "Individual paths, towers and rooms can have different access restrictions. If the passage beyond the gardens is closed, stay in the first enclosure and ask staff which viewpoints are available."
+      },
+      {
+        "question": "What does admission cost?",
+        "answer": "Bring proof of EU citizenship for free entry. The published rate for other visitors is €1.50. Check separately for guided activities."
+      },
+      {
+        "question": "Can I stay through the summer afternoon break?",
+        "answer": "On the split schedule the morning visit ends at 14:00. Choose the 19:00 session for an evening walk. Sundays follow the shorter daytime schedule."
+      },
+      {
+        "question": "Which section should I prioritise for archaeology?",
+        "answer": "Head for the second enclosure beyond the Muro de la Vela. If time is short, spend it tracing the palace layout from the walkway and allow time to walk back downhill."
       }
     ]
   }

@@ -32,7 +32,11 @@ export default function HoursSection() {
             <line x1="12" y1="16" x2="12" y2="12"/>
             <line x1="12" y1="8" x2="12.01" y2="8"/>
           </svg>
-          <p className="text-sm" style={{ color: 'var(--text-secondary)' }}>{t('tip')}</p>
+          <p className="text-sm" style={{ color: 'var(--text-secondary)' }}>{t('tip')}{' '}
+            <a className="underline" href="https://www.museosdeandalucia.es/web/conjuntomonumentallaalcazabaalmeria/informacion-general">{t('officialHours')}</a>
+            {' · '}
+            <a className="underline" href="https://www.museosdeandalucia.es/web/conjuntomonumentallaalcazabaalmeria/acceso">{t('adaptedRoute')}</a>
+          </p>
         </div>
       </div>
     </section>

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Alcazaba de Almería: Entradas, Horarios y Guía de Visita",
-    "description": "Planifica tu visita al Conjunto Monumental de la Alcazaba de Almería, una de las mayores fortalezas moriscas de España. Entradas y precios, horarios, cómo llegar, visitas guiadas y consejos para 2026."
+    "title": "Alcazaba de Almería | Entrada, horarios y recorrido",
+    "description": "Cómo llegar a la entrada de la calle Almanzor, cuándo abre la Alcazaba de Almería y qué ver en sus tres recintos. Consulta el acceso en silla de ruedas."
   },
   "header": {
     "theme": "Cambiar tema de color",
@@ -22,12 +22,12 @@
   },
   "intro": {
     "title": "Descubre la Alcazaba",
-    "description": "El Conjunto Monumental de la Alcazaba de Almería es una de las fortalezas moriscas más grandes que se conservan en España. Ubicado en Almería, Andalucía, este magnífico complejo monumental cuenta con una rica historia y domina la ciudad y el mar Mediterráneo, ofreciendo una experiencia histórica y cultural inmersiva.",
+    "description": "La Alcazaba de Almería se alza sobre el casco histórico. La subida desde la calle Almanzor enlaza tres paisajes distintos. Tras los jardines aparecen los restos de una ciudad palatina y, más arriba, el patio de armas del castillo cristiano.",
     "visitGuide": {
       "title": "Consejos de Visita",
       "items": [
         "Use zapatos cómodos para caminar, ya que la fortaleza tiene muchos caminos empedrados y escaleras.",
-        "Durante el verano, protéjase del sol y visite temprano en la mañana o al final de la tarde para evitar el calor.",
+        "Si usas silla de ruedas manual, avisa antes de ir. El acceso adaptado está en la calle Ramón Castilla Pérez, en la parte alta del conjunto.",
         "La fortaleza ofrece excelentes vistas panorámicas de la ciudad de Almería y su puerto."
       ]
     },
@@ -79,56 +79,58 @@
     "googleRating": "Valoración de Google",
     "googleRatingValue": "4.6 (16,443)",
     "address": "Dirección",
-    "addressValue": "RGRH+6W, C. Almanzor, s/n, 04002 Almería, España",
-    "plusCode": "Código Plus",
-    "plusCodeValue": "RGRH+6W Almería, España",
+    "addressValue": "Calle Almanzor, s/n, 04002 Almería, España",
+    "plusCode": "Acceso con aviso previo para silla manual",
+    "plusCodeValue": "Calle Ramón Castilla Pérez",
     "phone": "Teléfono",
     "phoneValue": "+34 950 80 10 08"
   },
   "hours": {
     "title": "Horario de Visita",
     "park": "Acceso al Recinto",
-    "parkTime": "Abierto de martes a domingo (el horario varía según la temporada, cerrado los lunes)",
-    "bestTime": "Mejor Época para Visitar",
-    "bestTimeSpring": "Primavera: Clima agradable, jardines en flor",
-    "bestTimeSummer": "Verano: Más fresco por las mañanas y tardes, evite el calor del mediodía",
-    "bestTimeAutumn": "Otoño: Clima templado, perfecto para paseos tranquilos",
-    "bestTimeWinter": "Invierno: Menos turistas, apreciación tranquila de los monumentos",
-    "tip": "Tenga en cuenta que los horarios de apertura específicos pueden variar según la temporada y los días festivos. Se recomienda planificar su visita en consecuencia."
+    "parkTime": "Domingos y festivos de apertura, de 9:00 a 15:00. Los lunes suele cerrar. Consulta las excepciones del calendario oficial.",
+    "bestTime": "De martes a sábado",
+    "bestTimeSpring": "Del 21 de marzo al 20 de junio · 9:00–21:00",
+    "bestTimeSummer": "Del 21 de junio al 20 de septiembre · 9:00–14:00 y 19:00–22:00",
+    "bestTimeAutumn": "Del 21 de septiembre al 20 de marzo · 9:00–18:00",
+    "bestTimeWinter": "Si coincide con un festivo, comprueba el horario especial.",
+    "tip": "El desalojo empieza 15 minutos antes del cierre. Pregunta en el control qué pasos y torres están abiertos ese día.",
+    "officialHours": "Horarios y tarifas oficiales",
+    "adaptedRoute": "Itinerario adaptado"
   },
   "tickets": {
     "title": "Información de Entradas",
     "park": "Visita al Recinto",
-    "parkPrice": "Gratis para ciudadanos de la UE, otros visitantes suelen pagar una tarifa nominal (alrededor de 1,5 EUR)",
+    "parkPrice": "Entrada gratuita para ciudadanos de la UE con acreditación. Resto de visitantes, 1,50 €.",
     "parking": "Aparcamiento",
     "parkingPrice": "Aparcamiento público de pago disponible en las inmediaciones",
     "guided": "Visitas Guiadas",
-    "guidedPrice": "Visitas guiadas de pago en profundidad disponibles en varios idiomas"
+    "guidedPrice": "Puedes recorrer el conjunto por libre. Consulta con la Alcazaba las fechas y la reserva de visitas organizadas."
   },
   "transport": {
     "title": "Cómo Llegar",
     "fromCenter": "Desde el Centro de Almería",
-    "fromCenterDesc": "La fortaleza se encuentra sobre el casco antiguo, a poca distancia a pie del centro de la ciudad, aunque implica una subida.",
+    "fromCenterDesc": "Desde la Puerta de Purchena, sigue la calle de las Tiendas hasta la plaza de la Administración Vieja. Baja por Arráez hasta la calle de la Reina y sube hacia la calle Almanzor.",
     "fromStation": "Desde la Estación de Tren/Autobús",
     "fromStationDesc": "A unos 2 km de la Estación Intermodal de Almería, accesible en autobús municipal o taxi.",
     "fromAirport": "Desde el Aeropuerto",
     "fromAirportDesc": "A unos 10 km del Aeropuerto de Almería, se recomienda tomar un taxi o autobús del aeropuerto hasta el centro de la ciudad y hacer transbordo.",
     "publicTransport": "Transporte Público",
-    "publicTransportDesc": "Varias líneas de autobuses locales paran cerca de la fortaleza.",
+    "publicTransportDesc": "El conjunto indica que la línea urbana 1 (Casco Histórico) para junto a la puerta principal. Comprueba la parada antes de subir al autobús.",
     "walking": "A Pie",
-    "walkingDesc": "Camine por las callejuelas históricas de la Medina para disfrutar de un paisaje único.",
+    "walkingDesc": "La rampa en zigzag tras la puerta tiene pendiente. Cuenta con el empedrado y los escalones también a la vuelta.",
     "driving": "En Coche",
     "drivingDesc": "Las calles alrededor de la fortaleza son estrechas; se recomienda aparcar en parkings públicos de la ciudad y subir a pie."
   },
   "route": {
     "title": "Ruta Recomendada",
-    "overview": "Un viaje a través de los tres recintos y experimente la evolución de la historia.",
+    "overview": "Toma el Muro de la Vela como referencia. La explanada al pie del muro es un buen lugar para descansar y decidir si te apetece seguir subiendo.",
     "steps": [
-      "Entre por la puerta principal y pasee por los hermosos jardines del primer recinto",
-      "Entre en el segundo recinto para explorar las ruinas del palacio y los aljibes islámicos",
-      "Suba al Muro de la Vela para disfrutar de una vista panorámica de la ciudad",
-      "Entre en el tercer recinto para ver la sólida fortaleza construida durante la época de los Reyes Católicos",
-      "Disfrute de la vista del puerto y del mar Mediterráneo desde el mirador de la muralla norte"
+      "Empieza en la calle Almanzor, s/n. Busca la Torre de la Guardia y sigue la rampa en zigzag hasta la Puerta de la Justicia.",
+      "Cruza los jardines del primer recinto hacia el Muro de la Vela. Si la cuesta ya te resulta exigente, puedes acortar aquí la visita.",
+      "El paso al segundo recinto está en el torreón del extremo sur del muro. Si está abierto, sigue la señalización.",
+      "En la zona palatina, fíjate en el trazado de las estancias a ras de suelo. Recorre los restos por el itinerario señalizado.",
+      "Si está abierto el tercer recinto, continúa hasta el patio de armas del castillo. Antes de acercarte a las torres, comprueba por dónde se vuelve."
     ]
   },
   "photoSpots": {
@@ -143,7 +145,7 @@
       {
         "title": "Mirador del Muro de la Vela",
         "description": "Desde aquí, capture las icónicas paredes blancas de Almería y el azul del mar Mediterráneo.",
-        "location": "Entre el Segundo y Tercer Recinto",
+        "location": "Entre el primer y el segundo recinto",
         "image": "/gallery/conjunto-monumental-de-la-alcazaba-de-almeria (2).jpg"
       },
       {
@@ -340,24 +342,36 @@
     "title": "Preguntas Frecuentes",
     "items": [
       {
-        "question": "¿La entrada a la Alcazaba de Almería es gratuita?",
-        "answer": "La entrada es gratuita para los ciudadanos de la Unión Europea. El resto de visitantes abona una tarifa nominal de unos 1,5 EUR. Hay aparcamiento público de pago en las inmediaciones."
+        "question": "¿Qué dirección pongo en el navegador para entrar a la Alcazaba?",
+        "answer": "Calle Almanzor, s/n, 04002 Almería. Un punto en el centro de la fortaleza puede llevarte al pie de la muralla. Sigue las indicaciones hacia la Torre de la Guardia."
       },
       {
-        "question": "¿Cuál es el horario de la Alcazaba?",
-        "answer": "El monumento está abierto de martes a domingo y cerrado los lunes. El horario varía según la temporada, por lo que se recomienda consultarlo antes de la visita."
+        "question": "¿Se puede visitar la Alcazaba en silla de ruedas?",
+        "answer": "La accesibilidad es parcial. Para entrar con silla manual por la calle Ramón Castilla Pérez, en el tercer recinto, avisa antes de la visita al 950 80 10 08 de 9:00 a 14:00. Ese acceso no está adaptado para sillas eléctricas. Consulta las alternativas antes de desplazarte."
       },
       {
-        "question": "¿Cómo llegar a la Alcazaba de Almería?",
-        "answer": "La fortaleza se encuentra sobre el casco antiguo y se puede llegar a pie desde el centro (con una subida). Está a unos 2 km de la estación de tren y autobús y a 10 km del aeropuerto, accesible en bus, taxi o a pie por la histórica Medina."
+        "question": "¿Hasta qué hora se admite la entrada por el acceso adaptado?",
+        "answer": "El límite es una hora y media antes del inicio del desalojo. Si el conjunto cierra a las 18:00, el desalojo empieza a las 17:45 y la última entrada por este acceso es a las 16:15."
       },
       {
-        "question": "¿Hay visitas guiadas?",
-        "answer": "Sí. Se ofrecen visitas guiadas de pago en profundidad en varios idiomas, que permiten conocer mejor las ruinas de los palacios, los aljibes islámicos y las defensas."
+        "question": "¿Por dónde discurre el itinerario adaptado?",
+        "answer": "Se sube por el foso hacia el patio de armas y el segundo recinto, donde hay un aseo adaptado. Pregunta si se puede continuar por la Torre Sur hasta la explanada del Muro de la Vela."
       },
       {
-        "question": "¿Qué es la Alcazaba y por qué visitarla?",
-        "answer": "El Conjunto Monumental de la Alcazaba de Almería es una de las mayores fortalezas moriscas que se conservan en España, mandada construir en el siglo X por Abderramán III. Sus tres recintos, jardines islámicos y vistas panorámicas sobre la ciudad y el Mediterráneo la convierten en una joya de Andalucía."
+        "question": "¿Se pueden recorrer siempre los tres recintos?",
+        "answer": "Los pasos, las torres y las salas pueden tener restricciones propias. Si está cerrado el paso desde los jardines, quédate en el primer recinto y pregunta qué miradores están disponibles."
+      },
+      {
+        "question": "¿Cuánto cuesta la entrada?",
+        "answer": "Presenta la acreditación de ciudadanía de la UE para entrar gratis. La tarifa publicada para el resto de visitantes es de 1,50 €. Consulta aparte las condiciones de las actividades guiadas."
+      },
+      {
+        "question": "¿Puedo quedarme dentro durante la pausa de verano?",
+        "answer": "Con horario partido, la visita de mañana termina a las 14:00. Para pasear al atardecer, elige el turno de las 19:00. Los domingos solo se abre en horario diurno."
+      },
+      {
+        "question": "¿Qué recinto elijo si me interesa la arqueología?",
+        "answer": "Prioriza el segundo, al otro lado del Muro de la Vela. Si vas con poco tiempo, dedica la visita a reconocer la planta del palacio desde el itinerario señalizado y reserva tiempo para bajar."
       }
     ]
   }

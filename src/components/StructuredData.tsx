@@ -35,8 +35,8 @@ export default async function StructuredData({ locale }: { locale: string }) {
         },
         geo: {
           '@type': 'GeoCoordinates',
-          latitude: 36.8386,
-          longitude: -2.4595,
+          latitude: 36.8400107,
+          longitude: -2.4701489,
         },
         aggregateRating: {
           '@type': 'AggregateRating',
